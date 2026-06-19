@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: #ffffff;
+  color: #212529;
+}
+
+.odoo-card {
+  @apply border border-odoo-border rounded-lg bg-white shadow-subtle;
+}
+
+.odoo-badge {
+  @apply inline-flex items-center rounded-full font-medium;
+  font-size: 11px;
+  padding: 2px 10px;
+}
+
+.progress-bar {
+  @apply w-full h-2 bg-gray-200 rounded-full overflow-hidden;
+}
+
+.progress-fill {
+  @apply h-full transition-colors duration-200;
+}
+
+.table-row-alt:nth-child(even) {
+  @apply bg-white;
+}
+
+.table-row-alt:nth-child(odd) {
+  @apply bg-odoo-light;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

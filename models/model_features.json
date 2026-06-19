@@ -1,0 +1,16 @@
+[
+    "account_age_months",
+    "avg_order_value",
+    "total_orders",
+    "days_since_last_purchase",
+    "discount_usage_rate",
+    "return_rate",
+    "customer_support_tickets",
+    "loyalty_member",
+    "browsing_frequency_per_week",
+    "cart_abandonment_rate",
+    "product_review_score_avg",
+    "engagement_score",
+    "satisfaction_score",
+    "price_sensitivity_index"
+]

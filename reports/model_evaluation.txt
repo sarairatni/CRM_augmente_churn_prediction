@@ -1,0 +1,64 @@
+SmartRetention CRM - Churn Model Evaluation
+================================================
+
+Dataset size: 6000 rows, 15 columns
+Train size: 4800 rows
+Test size: 1200 rows
+
+Churn distribution in full dataset:
+- 0: 5071 (84.52%)
+- 1: 929 (15.48%)
+
+Churn distribution in train set:
+- 0: 4057 (84.52%)
+- 1: 743 (15.48%)
+
+Churn distribution in test set:
+- 0: 1014 (84.50%)
+- 1: 186 (15.50%)
+
+Logistic Regression
+-------------------
+Accuracy: 0.9600
+Precision for class 1: 0.8108
+Recall for class 1: 0.9677
+F1-score for class 1: 0.8824
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.99      0.96      0.98      1014
+           1       0.81      0.97      0.88       186
+
+    accuracy                           0.96      1200
+   macro avg       0.90      0.96      0.93      1200
+weighted avg       0.97      0.96      0.96      1200
+
+Confusion matrix:
+[[972  42]
+ [  6 180]]
+
+Random Forest
+-------------
+Accuracy: 0.9692
+Precision for class 1: 0.9357
+Recall for class 1: 0.8602
+F1-score for class 1: 0.8964
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0       0.97      0.99      0.98      1014
+           1       0.94      0.86      0.90       186
+
+    accuracy                           0.97      1200
+   macro avg       0.96      0.92      0.94      1200
+weighted avg       0.97      0.97      0.97      1200
+
+Confusion matrix:
+[[1003   11]
+ [  26  160]]
+
+Model selection
+---------------
+Selected model: Random Forest. The highest F1-score for class 1 was used. In this CRM churn project, class 1 recall and F1-score are prioritized because missing churn-risk customers is costly.
